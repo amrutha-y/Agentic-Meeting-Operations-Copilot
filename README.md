@@ -15,20 +15,6 @@ decisions, evaluator, workflow tools) and a Streamlit UI for demoing locally.
   pip install -r requirements.txt
   ```
 
-## Run locally
-```
-streamlit run ui/streamlit_app.py
-```
-Open the Streamlit UI in your browser (http://localhost:8501).
 
-## Notes
-- This project uses a dummy LLMClient by default (no API keys).
-- To integrate a real LLM (Gemini/OpenAI), implement `providers/llm_client.py`.
-- No secrets are included. Use `.env` for any keys if integrating external services.
 
-## Structure
-See the `meeting-copilot-full` folder for code: agents, tools, memory, orchestrator, ui.
 
-## Submission Tips
-- Add your thumbnail and architecture PNG under `docs/` before submitting.
-- Include video link and README text in the competition portal.
